@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Service (Desktop) — VSMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9c8cb916a9e938e1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#780026',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9F1239',
+        'light-on-primary-container': '#FFADB6',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#004231',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C45',
+        'light-on-tertiary-container': '#88D2B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#251819',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EDD4D5',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F0',
+        'light-surface-container': '#FFE9EA',
+        'light-surface-container-high': '#FCE2E3',
+        'light-surface-container-highest': '#F6DDDE',
+        'light-on-surface': '#251819',
+        'light-surface-variant': '#FDDADC',
+        'light-on-surface-variant': '#594143',
+        'light-outline': '#8C7072',
+        'light-outline-variant': '#E0BEC1',
+        'light-inverse-surface': '#3C2C2E',
+        'light-inverse-on-surface': '#FFECED',
+        'light-inverse-primary': '#FFB2BA',
+        'dark-primary': '#FFB2BA',
+        'dark-on-primary': '#670020',
+        'dark-primary-container': '#9F1239',
+        'dark-on-primary-container': '#FFADB6',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#8BD5B8',
+        'dark-on-tertiary': '#003829',
+        'dark-tertiary-container': '#005C45',
+        'dark-on-tertiary-container': '#88D2B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1011',
+        'dark-on-background': '#F6DDDE',
+        'dark-surface': '#1D1011',
+        'dark-surface-dim': '#1D1011',
+        'dark-surface-bright': '#453536',
+        'dark-surface-container-lowest': '#170B0C',
+        'dark-surface-container-low': '#251819',
+        'dark-surface-container': '#2A1C1D',
+        'dark-surface-container-high': '#352627',
+        'dark-surface-container-highest': '#413132',
+        'dark-on-surface': '#F6DDDE',
+        'dark-surface-variant': '#594143',
+        'dark-on-surface-variant': '#E0BEC1',
+        'dark-outline': '#A8898C',
+        'dark-outline-variant': '#594143',
+        'dark-inverse-surface': '#F6DDDE',
+        'dark-inverse-on-surface': '#3C2C2E',
+        'dark-inverse-primary': '#B32446',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen bg-light-surface flex flex-col">
+    <!-- Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../customer-home-desktop/CustomerHomeDesktop.html" aria-label="Back to Customer Home" class="inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Book service</h1>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Apex Moto Care • Kothrud, Pune</span>
+          </div>
+        </div>
+        <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Instant slot confirmation</span>
+      </div>
+    </header>
+
+    <!-- Main 12-Column Booking Layout -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left 8 cols: Form Steps -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-xl min-w-0">
+        <!-- 1. Select Vehicle -->
+        <section aria-labelledby="select-vehicle-heading" class="flex flex-col gap-gutter-sm">
+          <h2 id="select-vehicle-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Select vehicle</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <button type="button" aria-pressed="true" class="text-left p-gutter-md rounded-md bg-light-surface-container-lowest border-2 border-light-primary flex flex-col gap-gutter-xs min-h-[44px]">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">directions_car</span>
+                <span class="material-symbols-outlined text-light-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Hyundai i20 Sportz</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 CD 9014 • 42,100 km</span>
+            </button>
+
+            <button type="button" aria-pressed="false" class="text-left p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs min-h-[44px] hover:border-light-primary">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">two_wheeler</span>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">RE Classic 350</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 AB 4821 • 18,420 km</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 2. Choose Services -->
+        <section aria-labelledby="choose-services-heading" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 id="choose-services-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Choose services</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Car service catalogue</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface-container-lowest border-2 border-light-primary cursor-pointer min-h-[44px]">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Periodic Oil &amp; Filter Service</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Engine oil, oil filter, 24-point check • 90 mins</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">₹2,450</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface-container-lowest border-2 border-light-primary cursor-pointer min-h-[44px]">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Wheel Alignment &amp; Balancing</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">4-wheel laser alignment • 45 mins</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">₹850</span>
+            </label>
+
+            <label class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer min-h-[44px]">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" class="rounded border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">AC Filter &amp; Cabin Sanitisation</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vent cleaning &amp; filter check • 30 mins</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-md">₹650</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- 3. Pick Date & Slot -->
+        <section aria-labelledby="pick-slot-heading" class="flex flex-col gap-gutter-sm">
+          <h2 id="pick-slot-heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">3. Pick date &amp; time slot</h2>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" class="min-h-[44px] px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-md">
+              <span data-design-text-token="label-md">Today, 02 Dec</span>
+            </button>
+            <button type="button" class="min-h-[44px] px-gutter-md py-gutter-xs rounded border-2 border-light-primary bg-light-surface-container-low text-light-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Wed, 03 Dec</span>
+            </button>
+            <button type="button" class="min-h-[44px] px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-md">
+              <span data-design-text-token="label-md">Thu, 04 Dec</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+            <button type="button" class="min-h-[52px] px-gutter-md py-gutter-sm rounded border-2 border-light-primary bg-light-surface-container-lowest flex flex-col items-start">
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">10:00 AM IST</span>
+              <span class="font-body text-body-sm text-light-secondary" data-design-text-token="body-sm">2 bays open</span>
+            </button>
+            <button type="button" class="min-h-[52px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col items-start">
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">12:30 PM IST</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1 bay open</span>
+            </button>
+            <button type="button" class="min-h-[52px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col items-start">
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">03:00 PM IST</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3 bays open</span>
+            </button>
+            <button type="button" disabled class="min-h-[52px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-high flex flex-col items-start cursor-not-allowed">
+              <span class="font-label text-label-lg text-light-on-surface-variant line-through tabular-nums" data-design-text-token="label-lg">05:00 PM IST</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Slot full</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 4. Notes -->
+        <section class="flex flex-col gap-gutter-xs">
+          <label for="booking-notes" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Notes for mechanic (optional)</label>
+          <textarea id="booking-notes" rows="3" maxlength="500" placeholder="e.g., Mild vibration above 70 km/h on front left wheel" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+        </section>
+      </div>
+
+      <!-- Right 4 cols: Booking Summary Card -->
+      <aside class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md sticky top-20">
+        <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Booking summary</h2>
+
+        <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vehicle &amp; slot</span>
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Hyundai i20 Sportz (MH 12 CD 9014)</span>
+          <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Wed, 03 Dec 2026 • 10:00 AM IST</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Selected services (2h 15m)</span>
+          <div class="flex items-center justify-between font-body text-body-md">
+            <span class="text-light-on-surface" data-design-text-token="body-md">Periodic Oil &amp; Filter Service</span>
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">₹2,450</span>
+          </div>
+          <div class="flex items-center justify-between font-body text-body-md">
+            <span class="text-light-on-surface" data-design-text-token="body-md">Wheel Alignment &amp; Balancing</span>
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">₹850</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Indicative total</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">₹3,300</span>
+        </div>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          Indicative price — final bill may vary if spare parts are required.
+        </p>
+
+        <a href="../customer-home-desktop/CustomerHomeDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Confirm booking</span>
+        </a>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>
