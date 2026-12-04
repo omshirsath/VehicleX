@@ -6,6 +6,7 @@
   "type": "module",
   "main": "src/server.js",
   "scripts": {
+    "build": "node --check src/server.js",
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "worker": "node -e \"process.env.ENTRY_MODE='worker'; import('./src/server.js')\"",
