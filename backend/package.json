@@ -1,0 +1,29 @@
+{
+  "name": "vsms-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vehicle Service Management System (VSMS) multi-tenant SaaS backend (modular monolith)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "worker": "node -e \"process.env.ENTRY_MODE='worker'; import('./src/server.js')\"",
+    "realtime": "node -e \"process.env.ENTRY_MODE='realtime'; import('./src/server.js')\"",
+    "seed": "node src/scripts/seed.js",
+    "test": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "test:isolation": "node --test tests/integration/crossTenantIsolation.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.9.0",
+    "nodemailer": "^6.9.16",
+    "redis": "^4.7.0"
+  }
+}
