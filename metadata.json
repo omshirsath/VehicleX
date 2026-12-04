@@ -1,0 +1,6 @@
+{
+  "name": "VSMS — Vehicle Service Management System",
+  "description": "Multi-garage SaaS platform for vehicle service bookings, job cards, mechanic workflows, parts inventory, invoicing, payments, and live customer tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

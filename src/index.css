@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #780026;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9F1239;
+  --color-light-on-primary-container: #FFADB6;
+
+  --color-light-secondary: #006A61;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #86F2E4;
+  --color-on-secondary-container: #006F66;
+
+  --color-light-tertiary: #004231;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #005C45;
+  --color-on-tertiary-container: #88D2B5;
+
+  --color-light-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-light-background: #FFF8F7;
+  --color-light-on-background: #251819;
+  --color-light-surface: #FFF8F7;
+  --color-light-surface-dim: #EDD4D5;
+  --color-light-surface-bright: #FFF8F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0F0;
+  --color-light-surface-container: #FFE9EA;
+  --color-light-surface-container-high: #FCE2E3;
+  --color-light-surface-container-highest: #F6DDDE;
+  --color-light-on-surface: #251819;
+  --color-light-surface-variant: #FDDADC;
+  --color-light-on-surface-variant: #594143;
+  --color-light-outline: #8C7072;
+  --color-light-outline-variant: #E0BEC1;
+  --color-light-inverse-surface: #3C2C2E;
+  --color-light-inverse-on-surface: #FFECED;
+  --color-light-inverse-primary: #FFB2BA;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

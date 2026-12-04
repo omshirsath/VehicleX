@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Board — VSMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9c8cb916a9e938e1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#780026',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9F1239',
+        'light-on-primary-container': '#FFADB6',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#004231',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C45',
+        'light-on-tertiary-container': '#88D2B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#251819',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EDD4D5',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F0',
+        'light-surface-container': '#FFE9EA',
+        'light-surface-container-high': '#FCE2E3',
+        'light-surface-container-highest': '#F6DDDE',
+        'light-on-surface': '#251819',
+        'light-surface-variant': '#FDDADC',
+        'light-on-surface-variant': '#594143',
+        'light-outline': '#8C7072',
+        'light-outline-variant': '#E0BEC1',
+        'light-inverse-surface': '#3C2C2E',
+        'light-inverse-on-surface': '#FFECED',
+        'light-inverse-primary': '#FFB2BA',
+        'dark-primary': '#FFB2BA',
+        'dark-on-primary': '#670020',
+        'dark-primary-container': '#9F1239',
+        'dark-on-primary-container': '#FFADB6',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#8BD5B8',
+        'dark-on-tertiary': '#003829',
+        'dark-tertiary-container': '#005C45',
+        'dark-on-tertiary-container': '#88D2B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1011',
+        'dark-on-background': '#F6DDDE',
+        'dark-surface': '#1D1011',
+        'dark-surface-dim': '#1D1011',
+        'dark-surface-bright': '#453536',
+        'dark-surface-container-lowest': '#170B0C',
+        'dark-surface-container-low': '#251819',
+        'dark-surface-container': '#2A1C1D',
+        'dark-surface-container-high': '#352627',
+        'dark-surface-container-highest': '#413132',
+        'dark-on-surface': '#F6DDDE',
+        'dark-surface-variant': '#594143',
+        'dark-on-surface-variant': '#E0BEC1',
+        'dark-outline': '#A8898C',
+        'dark-outline-variant': '#594143',
+        'dark-inverse-surface': '#F6DDDE',
+        'dark-inverse-on-surface': '#3C2C2E',
+        'dark-inverse-primary': '#B32446',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">
+          <span data-design-text-token="title-md">V</span>
+        </div>
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Apex Moto Care</span>
+      </div>
+      <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Job Board</span>
+    </header>
+
+    <!-- Persistent Admin Sidebar (Verbatim Shell) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">
+            <span data-design-text-token="title-md">V</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Apex Moto Care</span>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Active • Pune</span>
+          </div>
+        </div>
+
+        <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#bookings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Bookings</span>
+          </a>
+          <a href="../job-board/JobBoard.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-light-surface-container-low text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">view_kanban</span>
+            <span data-design-text-token="label-lg">Job Board</span>
+          </a>
+          <a href="#customers" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+            <span data-design-text-token="label-lg">Customers</span>
+          </a>
+          <a href="#parts" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Parts &amp; Stock</span>
+          </a>
+          <a href="../invoice-detail/InvoiceDetail.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg">Invoices &amp; Dues</span>
+          </a>
+          <a href="#reports" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Reports</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Garage Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm px-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-surface-container-high text-light-on-surface flex items-center justify-center font-label text-label-md">
+          <span data-design-text-token="label-md">SD</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Suresh Deshmukh</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Garage Admin</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md lg:p-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Job board</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">14 active job cards across workshop bays</p>
+        </div>
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Walk-in check-in</span>
+        </button>
+      </header>
+
+      <!-- Filter Bar -->
+      <section aria-label="Filter jobs" class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" class="min-h-[36px] px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap"><span data-design-text-token="label-md">All (14)</span></button>
+          <button type="button" class="min-h-[36px] px-gutter-md rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md whitespace-nowrap"><span data-design-text-token="label-md">Cars (6)</span></button>
+          <button type="button" class="min-h-[36px] px-gutter-md rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md whitespace-nowrap"><span data-design-text-token="label-md">Bikes (8)</span></button>
+          <button type="button" class="min-h-[36px] px-gutter-md rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md whitespace-nowrap"><span data-design-text-token="label-md">Overdue (1)</span></button>
+        </div>
+
+        <div class="w-full sm:w-72 relative flex items-center">
+          <span class="material-symbols-outlined absolute left-gutter-md text-light-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search JOB ID, plate, customer" class="w-full min-h-[40px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+      </section>
+
+      <!-- 4-Column Kanban Grid -->
+      <section aria-label="Job status columns" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-start">
+        <!-- Column 1: Checked-in / Inspection -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm px-gutter-xs py-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Checked-in</h2>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0"><span data-design-text-token="mono-sm">3</span></span>
+          </header>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">JOB-1044</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">10:05 AM</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Honda Activa 6G</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 TR 1190 • Neha S.</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Unassigned</span>
+              <button type="button" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Assign</button>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">JOB-1043</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">09:40 AM</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Maruti Swift VXi</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 KL 5520 • K. Rao</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vikram</span>
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Inspection</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Column 2: Awaiting Approval -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm px-gutter-xs py-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Awaiting Approval</h2>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0"><span data-design-text-token="mono-sm">2</span></span>
+          </header>
+
+          <article class="bg-light-surface-container-lowest border-2 border-warning rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">JOB-1042</span>
+              <span class="font-mono text-mono-sm text-warning tabular-nums" data-design-text-token="mono-sm">Est. ₹1,450</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">RE Classic 350</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 AB 4821 • Rohan K.</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Imran</span>
+              <span class="font-label text-label-sm text-warning" data-design-text-token="label-sm">Sent 10:20 AM</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">JOB-1039</span>
+              <span class="font-mono text-mono-sm text-warning tabular-nums" data-design-text-token="mono-sm">Est. ₹3,200</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Tata Nexon XZ+</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 14 GH 8812 • S. More</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Raju</span>
+              <button type="button" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Log phone OK</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Column 3: In Progress / Awaiting Parts -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm px-gutter-xs py-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">In Progress</h2>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0"><span data-design-text-token="mono-sm">4</span></span>
+          </header>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">JOB-1040</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">ETA 04:00 PM</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Hyundai Creta SX</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 PQ 7741 • Amit J.</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Imran</span>
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">In Progress</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-error rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-error" data-design-text-token="mono-md">JOB-1035</span>
+              <span class="font-label text-label-sm text-light-error" data-design-text-token="label-sm">Overdue</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Yamaha FZ-S V3</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 12 DE 2019 • P. Verma</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vikram</span>
+              <span class="font-label text-label-sm text-light-error" data-design-text-token="label-sm">Awaiting Parts</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Column 4: Ready for Delivery -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm px-gutter-xs py-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Ready for Delivery</h2>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0"><span data-design-text-token="mono-sm">3</span></span>
+          </header>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">JOB-1041</span>
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">QC Passed</span>
+            </div>
+            <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Honda City ZX</h3>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MH 14 XY 3102 • Meera N.</span>
+            <div class="pt-gutter-xs mt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vikram</span>
+              <a href="../invoice-detail/InvoiceDetail.html" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">View invoice</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
